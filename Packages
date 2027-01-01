@@ -1,0 +1,13 @@
+Package: com.troly.tweak
+Name: TroLy AI
+Version: 1.1
+Architecture: iphoneos-arm
+Section: Tweaks
+Maintainer: TroLy
+Depends: mobilesubstrate, libactivator, firmware (>= 6.0)
+Description: Tro ly giong noi, giu nut Home
+Filename: debs/com.troly.tweak_1.1.deb
+Size: 37874
+MD5sum: 04a958a845024838db3ff131d02677c2
+SHA256: a33c8f87af51207e072773e863d70f822f31ef5826b49d4d5fbd71201dd2f8d4
+
