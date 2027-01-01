@@ -1,0 +1,7 @@
+Origin: TroLy
+Label: TroLy AI
+Suite: stable
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Repo TroLy AI
