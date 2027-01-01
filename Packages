@@ -1,26 +1,16 @@
-Package: com.troly.tweak
-Name: TroLy AI
-Version: 1.5
-Architecture: iphoneos-arm
+Package: com.virts.virtsmouse
+Name: VirtsMouse
+Description: Con tro chuot cho iOS 6.1.x (thu nghiem): UDP port 55667, khung BTstack/HOGP.
+Maintainer: VirtsMouse Dev
+Author: VirtsMouse Dev
 Section: Tweaks
-Maintainer: TroLy
-Depends: mobilesubstrate, libactivator, preferenceloader, firmware (>= 6.0)
-Description: Tro ly giong noi, giu nut Home
-Filename: debs/com.troly.tweak_1.5.deb
-Size: 598398
-MD5sum: 72a7a2f82a0666586ac8ed352f30597a
-SHA256: 031497aa97c13818647ba048ac77290c385d40f3677a7d899a93f48897b4460f
-
-Package: com.troly.tweak5
-Name: TroLy AI (iOS 5)
-Version: 1.5
+Depends: mobilesubstrate, firmware (>= 6.0)
 Architecture: iphoneos-arm
-Section: Tweaks
-Maintainer: TroLy
-Depends: mobilesubstrate, libactivator, preferenceloader, firmware (>= 5.0), firmware (<< 6.0)
-Description: Tro ly giong noi, giu nut Home
-Filename: debs/com.troly.tweak5_1.5.deb
-Size: 598606
-MD5sum: f063acaf52c7f00264da382857e7250e
-SHA256: edbaaf5b0a8586dab5d72894950672f568e9898a93e55443cfa52d3ad12319e6
+Version: 0.2.0
+Installed-Size: 60
+Filename: debs/com.virts.virtsmouse_0.2.0_iphoneos-arm.deb
+Size: 7774
+MD5sum: d1482974a208bf60ea098f3a11e4a184
+SHA1: c3cb7264840f3ba1ddba362a9bc97b71e1db448e
+SHA256: 02c2c0d674aa04717cd5849ecfd73c0c933c2021a8d138e584ae4bbe9d3b403e
 
