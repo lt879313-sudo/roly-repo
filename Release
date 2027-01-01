@@ -1,7 +1,8 @@
-Origin: TroLy
-Label: TroLy AI
+Origin: roly-repo
+Label: roly-repo
 Suite: stable
+Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm
 Components: main
-Description: Repo TroLy AI
+Description: Kho luu tru tweak cua roly-repo (TroLyAI)
