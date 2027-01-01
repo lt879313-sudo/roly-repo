@@ -11,3 +11,16 @@ Size: 127850
 MD5sum: 64242075760a0aea0951cfa3ab9e7051
 SHA256: 7b3267b6bc9aa97ef2cc315d3ba1f58654fb358648c2602c2a6ec4c7e274a7cc
 
+Package: com.troly.tweak5
+Name: TroLy AI (iOS 5)
+Version: 1.4
+Architecture: iphoneos-arm
+Section: Tweaks
+Maintainer: TroLy
+Depends: mobilesubstrate, libactivator, preferenceloader, firmware (>= 5.0), firmware (<< 6.0)
+Description: Tro ly giong noi, giu nut Home
+Filename: debs/com.troly.tweak5_1.4.deb
+Size: 128300
+MD5sum: ebff6f4a9f422388dbcc9cb7026d3523
+SHA256: 86c0d48dcaf4926dbc9b62ba7ed3f5260a454d067945b419f57e49124b52c1b5
+
