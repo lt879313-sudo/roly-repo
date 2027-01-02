@@ -1,0 +1,9 @@
+Package: com.tromouse.probe
+Name: TroMouse Probe
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Ban thu nghiem: ghi log su kien HID tu chuot/ban phim. Chua dieu khien con tro.
+Maintainer: TroMouse
+Author: TroMouse
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 5.0), firmware (<< 9.0)
